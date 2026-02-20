@@ -22,6 +22,9 @@
   - `Filters.hpp`: 互補濾波實現。
   - `IMU.hpp` & `Motor.hpp`: 硬體抽象層接口。
 
+### 相關文檔
+- [互補濾波算法講解](./docs/Filtering_Algorithm.md) - 詳細說明專案中使用的濾波邏輯。
+
 ### 如何編譯
 使用 Clang 或 GCC 編譯：
 ```bash
@@ -48,6 +51,9 @@ A C++ based control system for a Single-Axis Electronic Gimbal. This project fea
   - `PID.hpp`: PID algorithm implementation.
   - `Filters.hpp`: Complementary Filter implementation.
   - `IMU.hpp` & `Motor.hpp`: Hardware Abstraction Layer (HAL) interfaces.
+
+### Documentation
+- [Complementary Filter Explanation](./docs/Filtering_Algorithm.md) - Deep dive into the filtering logic used in this project.
 
 ### How to Build
 Compile using Clang or GCC:
